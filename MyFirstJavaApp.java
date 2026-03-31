@@ -22,6 +22,21 @@ public class MyFirstJavaApp {
         try (Scanner scanner1 = new Scanner(wordsAndNumbers)) {
             scanner1.findAll("e").map(MatchResult::group).forEach(System.out::println);
         }
+
+        // Interface, Class & Static & instance Variable Practice
+
+        // Static Variable
+        VariablesPractice vp = new VariablesPractice();
+        System.out.println("\n---------- Static Variable Example ---------- ");
+        System.out.println("Today's date is : "+vp.getTodayDate());
+        VariablesPractice.todayDate = "2024-06-01";
+        System.out.println("Changed date is : "+vp.getTodayDate());
+
+        // Instance Variable
+        System.out.println("\n---------- Instance Variable Example ---------- ");
+        System.out.println("Today's date is : "+vp.getTodayDate1("2024-06-01"));
+        System.out.println("Today's date is : "+vp.getTodayDate1("2024-06-02"));
+        System.out.println("Today's date is : "+vp.getTodayDate1("2024-06-03"));
     }
 }
 
